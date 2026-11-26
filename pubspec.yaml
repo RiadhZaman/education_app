@@ -1,0 +1,113 @@
+name: education_app
+description: "A new Flutter project."
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dartz: ^0.10.1
+  equatable: ^2.0.7
+  file_picker: ^11.0.2
+  font_awesome_flutter: ^11.0.0
+  get_it: ^9.0.5
+#  iconly: ^1.0.1
+  image_picker: ^1.2.1
+  intl: ^0.20.2
+  lottie: ^3.0.0
+  open_file: ^3.5.10
+  path_provider: ^2.1.5
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.3
+  smooth_page_indicator: ^2.0.1
+  swipe_to: ^1.0.6
+  url_launcher: ^6.3.2
+#  youtube_metadata: ^1.0.1
+  video_thumbnail: ^0.5.6
+  chewie: ^1.13.0
+  bloc: ^9.1.0
+  flutter_bloc: ^9.1.1
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+  http: ^1.6.0
+  firebase_auth: ^6.1.2
+  firebase_ui_auth: ^3.0.1
+  uuid: ^4.5.3
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.4
+  very_good_analysis: ^10.0.0
+  bloc_test: ^10.0.0
+  firebase_auth_mocks: ^0.15.1
+  google_sign_in_mocks: ^0.3.0
+  fake_cloud_firestore: ^4.1.0+1
+  firebase_storage_mocks: ^0.8.0+1
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/lottie/
+    - assets/vectors/
+
+  fonts:
+    - family: Work Sans
+      fonts:
+        - asset: assets/fonts/work_sans/WorkSans-Black.ttf
+          weight: 800
+        - asset: assets/fonts/work_sans/WorkSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/work_sans/WorkSans-Italic.ttf
+          style: italic
+          weight: 400
+        - asset: assets/fonts/work_sans/WorkSans-Light.ttf
+          weight: 300
+        - asset: assets/fonts/work_sans/WorkSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/work_sans/WorkSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/work_sans/WorkSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/work_sans/WorkSans-Thin.ttf
+          weight: 100
+
+    - family: Noto Sans Bengali
+      fonts:
+        - asset: assets/fonts/noto_serif_bengali/NotoSerifBengali-Black.ttf
+          weight: 800
+        - asset: assets/fonts/noto_serif_bengali/NotoSerifBengali-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/noto_serif_bengali/NotoSerifBengali-Light.ttf
+          weight: 300
+        - asset: assets/fonts/noto_serif_bengali/NotoSerifBengali-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/noto_serif_bengali/NotoSerifBengali-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/noto_serif_bengali/NotoSerifBengali-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/noto_serif_bengali/NotoSerifBengali-Thin.ttf
+          weight: 100
+
+    - family: IconlyBold
+      fonts:
+        - asset: assets/fonts/iconly_riz/IconlyBold.ttf
+    - family: IconlyBroken
+      fonts:
+        - asset: assets/fonts/iconly_riz/IconlyBroken.ttf
+    - family: IconlyLight
+      fonts:
+        - asset: assets/fonts/iconly_riz/IconlyLight.ttf

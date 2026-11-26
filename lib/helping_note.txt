@@ -1,0 +1,24 @@
+* Command for getting All dependencies together:
+flutter pub add bloc flutter_bloc dartz equatable file_picker font_awesome_flutter get_it iconly image_picker intl lottie open_file path_provider provider shared_preferences smooth_page_indicator swipe_to url_launcher youtube_metadata video_thumbnail chewie && flutter pub get
+
+* Command for getting All dependencies for testing together:
+flutter pub add -d bloc_test mocktail && flutter pub get
+
+
+https://github.com/dastagir-ahmed?tab=repositories
+
+* Goto " android/app/build.gradle.kts " location, then inside " defaultConfig " area add new
+entity 'multiDexEnabled true' and set 'minSdk = 19'
+
+* For testing Firebase functions we need to use these following packages:
+
+      firebase_auth_mocks: ^0.15.1
+      google_sign_in_mocks: ^0.4.1
+      fake_cloud_firestore: ^4.1.0+1
+      firebase_storage_mocks: ^0.8.0+1
+  Command:
+  flutter pub add firebase_auth_mocks google_sign_in_mocks fake_cloud_firestore firebase_storage_mocks -d
+
+
+  We use md.riadhzaman id for firebase.
+  We use 'temp-mail.org' for using testing our forgot password event.

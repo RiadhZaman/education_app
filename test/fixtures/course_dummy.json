@@ -1,0 +1,18 @@
+{
+  "id": "_empty.id",
+  "title": "_empty.title",
+  "description": "_empty.description",
+  "groupId": "_empty.groupId",
+  "image": "_empty.image",
+  "numberOfExams": 0,
+  "numberOfMaterials": 0,
+  "numberOfVideos": 0,
+  "createdAt": {
+    "_seconds": 1779634563430,
+    "_nanoseconds": 123456000
+  },
+  "updatedAt": {
+    "_seconds": 1779634563430,
+    "_nanoseconds": 123456000
+  }
+}
